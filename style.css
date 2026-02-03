@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    line-height: 1.6;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, rgba(120,0,255,0.45), transparent 50%),
+        radial-gradient(circle at bottom right, rgba(0,180,255,0.45), transparent 50%),
+        url("https://img.freepik.com/vector-gratis/fondo-pentagrama-musical-brillante-notas-sonido_1017-31220.jpg?semt=ais_hybrid&w=740&q=80") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.65);
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(127, 92, 255, 0.6);
+    backdrop-filter: blur(6px);
+    max-width: 400px;
+    width: 90%;
+}
+
+.logo {
+    max-width: 100%;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.slogan {
+    font-size: 1.3rem;
+    color: #cfd8ff;
+}
+
+/* SECCIONES */
+.section {
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.section.dark {
+    background-color: #0a0a0a;
+}
+
+.section h2 {
+    color: #b388ff;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background: rgba(10, 10, 10, 0.9);
+    padding: 30px;
+    width: 300px;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow:
+        0 0 15px rgba(0, 200, 255, 0.4),
+        0 0 25px rgba(140, 0, 255, 0.3);
+}
+
+.info-card h3 {
+    color: #b388ff;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    max-height: 90px;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.info-card.expanded .card-text {
+    max-height: 500px;
+}
+
+.read-more {
+    margin-top: 15px;
+    background: none;
+    border: none;
+    color: #00c6ff;
+    cursor: pointer;
+}
+
+/* FORM */
+.form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form input,
+.form textarea {
+    background: rgba(20,20,20,0.9);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+    color: #aaa;
+}
+
+.form input:focus,
+.form textarea:focus {
+    border-color: #7f5cff;
+    box-shadow: 0 0 8px rgba(127,92,255,0.6);
+}
+
+.form button {
+    background: linear-gradient(90deg, #7f5cff, #00c6ff);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    padding: 20px;
+    color: #aaa;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .section {
+        padding: 60px 10%;
+    }
+}
+
+
+@media (max-width: 1024px) {
+    .section {
+        padding: 60px 8%;
+    }
+
+    .cards-container {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info-card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .card-text {
+        max-height: 70px; /* menos texto visible en móvil */
+    }
+}
+
+
+
+/*HERO responsive (clave para celular)*/
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .hero-content {
+        padding: 20px 15px;
+    }
+
+    .logo {
+        max-height: 180px;
+    }
+
+    .slogan {
+        font-size: 1.1rem;
+    }
+}
+
+
+
+/*Formulario cómodo en celular*/
+@media (max-width: 600px) {
+    .form {
+        width: 100%;
+    }
+
+    .form input,
+    .form textarea {
+        font-size: 0.95rem;
+    }
+
+    .form button {
+        font-size: 1rem;
+    }
+}
+
+
+/*Tipografía escalable*/
+@media (max-width: 480px) {
+    body {
+        font-size: 0.95rem;
+    }
+
+    .section h2 {
+        font-size: 1.7rem;
+    }
+}
+
+
+.form select {
+    background: rgba(20,20,20,0.9);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form select:focus {
+    border-color: #7f5cff;
+    box-shadow: 0 0 8px rgba(127,92,255,0.6);
+}
